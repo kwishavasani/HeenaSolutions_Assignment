@@ -1,0 +1,26 @@
+ h1 {
+  text-align: center;
+  color: #3910ee;
+}
+
+nav {
+  text-align: center;
+  display:inline-flexbox;
+  background-color:blueviolet;
+  margin: 20px;
+}
+
+a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: blue;
+}
+
+a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.background {
+  color:blueviolet
+}

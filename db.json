@@ -1,0 +1,77 @@
+{
+  "employees": [
+    {
+      "emp_code": "501",
+      "emp_department": "Sales",
+      "name": "Akansha Mehra",
+      "address": "Bodakdev",
+      "city": "Ahmedabad",
+      "id": "iFBNtKoSgyA"
+    },
+    {
+      "emp_code": "",
+      "emp_department": "",
+      "name": "",
+      "address": "",
+      "city": "",
+      "id": "QIJbwPfuLBc"
+    },
+    {
+      "emp_code": "",
+      "emp_department": "",
+      "name": "",
+      "address": "",
+      "city": "",
+      "id": "INseP_SMrUg"
+    },
+    {
+      "emp_code": "",
+      "emp_department": "",
+      "name": "",
+      "address": "",
+      "city": "",
+      "id": "qtIAFogSnB4"
+    },
+    {
+      "emp_code": "502",
+      "emp_department": "HR ",
+      "name": "Bansi",
+      "address": "Brooklyn Road, Bellencia",
+      "city": "Banglore ",
+      "id": "REU8Qh_Pubk"
+    },
+    {
+      "emp_code": "",
+      "emp_department": "",
+      "name": "",
+      "address": "",
+      "city": "",
+      "id": "2g0j1wGGAdg"
+    },
+    {
+      "emp_code": "503",
+      "emp_department": "Finance",
+      "name": "Carolina",
+      "address": "CastWood Society",
+      "city": "Calcutta ",
+      "id": "LrIpESKi5Vs"
+    },
+    {
+      "emp_code": "504 ",
+      "emp_department": "IT",
+      "name": "Dax",
+      "address": "Dharmendra Road",
+      "city": "Daman",
+      "id": "l7Pf236ggE0"
+    },
+    {
+      "emp_code": "505",
+      "emp_department": "Marketing",
+      "name": "Elina",
+      "address": "Evergreen Society ",
+      "city": "Ernakulam ",
+      "id": "PNuj_tAkkSM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
